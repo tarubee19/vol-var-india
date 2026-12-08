@@ -17,9 +17,9 @@ Every number below is written by `scripts/update_readme.py` from the files in `r
 typed by hand, and refreshed with the data.
 
 <!-- HEADLINE:START -->
-- **Forecasting:** on 31,063 out-of-sample forecasts (2019-01-22 to 2026-12-03), LightGBM (pooled) cuts QLIKE loss by 4.1% against the RiskMetrics EWMA benchmark (Diebold-Mariano p <0.001) and has the lowest loss on 16 of 16 series.
+- **Forecasting:** on 31,095 out-of-sample forecasts (2019-01-22 to 2026-12-07), LightGBM (pooled) cuts QLIKE loss by 4.0% against the RiskMetrics EWMA benchmark (Diebold-Mariano p <0.001) and has the lowest loss on 16 of 16 series.
 - **Single-stock VaR:** 99% filtered-historical-simulation VaR on the EWMA forecast passes Christoffersen's conditional-coverage test on 100% of series (mean ES ratio 1.00).
-- **Portfolio VaR:** the equal-weight book's 99% VaR (EWMA covariance + FHS) is breached on 1.42% of 1,692 days (target 1%), Kupiec p 0.10, Basel zone green.
+- **Portfolio VaR:** the equal-weight book's 99% VaR (EWMA covariance + FHS) is breached on 1.42% of 1,694 days (target 1%), Kupiec p 0.10, Basel zone green.
 - **Stress:** replayed on today's book, the worst historical scenario is the COVID-19 crash (-34.6%, INR -34.59 lakh on INR 1 crore).
 <!-- HEADLINE:END -->
 
@@ -30,34 +30,34 @@ typed by hand, and refreshed with the data.
 ## Today's risk snapshot
 
 <!-- SNAPSHOT:START -->
-Forecasts for **2026-12-04**, using closing prices up to 2026-12-03. Rebuilt every weekday after the NSE close by the [daily refresh workflow](https://github.com/tarubee19/vol-var-india/actions/workflows/refresh.yml).
+Forecasts for **2026-12-08**, using closing prices up to 2026-12-07. Rebuilt every weekday after the NSE close by the [daily refresh workflow](https://github.com/tarubee19/vol-var-india/actions/workflows/refresh.yml).
 
 | Equal-weight book (INR 1 crore) | VaR | Expected Shortfall |
 |---|---|---|
-| 95.0% level | 1.91% (INR 1.91 lakh) | 2.51% (INR 2.51 lakh) |
-| 97.5% level | 2.18% (INR 2.18 lakh) | 2.95% (INR 2.95 lakh) |
-| 99.0% level | 3.27% (INR 3.27 lakh) | 3.59% (INR 3.59 lakh) |
+| 95.0% level | 1.85% (INR 1.85 lakh) | 2.43% (INR 2.43 lakh) |
+| 97.5% level | 2.12% (INR 2.12 lakh) | 2.87% (INR 2.87 lakh) |
+| 99.0% level | 3.17% (INR 3.17 lakh) | 3.49% (INR 3.49 lakh) |
 
 <details><summary>Per-stock next-day risk (LightGBM (pooled), filtered historical simulation)</summary>
 
 | Ticker | Daily vol | Annualised vol | 99% VaR | 99% ES |
 |---|---|---|---|---|
-| TCS | 1.88% | 29.9% | 5.25% | 6.70% |
-| INFY | 1.70% | 27.0% | 5.24% | 6.29% |
-| BHARTIARTL | 1.68% | 26.7% | 4.92% | 5.47% |
-| MARUTI | 1.68% | 26.6% | 4.43% | 5.45% |
-| AXISBANK | 1.45% | 23.1% | 4.22% | 5.93% |
-| RELIANCE | 1.65% | 26.2% | 3.91% | 5.12% |
-| HINDUNILVR | 1.54% | 24.4% | 3.75% | 6.02% |
-| ASIANPAINT | 1.39% | 22.0% | 3.44% | 4.04% |
-| KOTAKBANK | 1.34% | 21.3% | 3.43% | 4.83% |
-| SUNPHARMA | 1.35% | 21.4% | 3.37% | 4.10% |
-| ICICIBANK | 1.42% | 22.5% | 3.36% | 3.94% |
-| HDFCBANK | 1.37% | 21.7% | 3.28% | 4.56% |
-| SBIN | 1.45% | 23.1% | 3.28% | 4.47% |
-| ITC | 1.54% | 24.4% | 3.12% | 8.40% |
-| LT | 1.10% | 17.5% | 3.06% | 3.75% |
-| NIFTY50 | 1.02% | 16.2% | 2.67% | 3.11% |
+| INFY | 1.61% | 25.5% | 4.98% | 5.93% |
+| TCS | 1.72% | 27.3% | 4.74% | 6.08% |
+| AXISBANK | 1.51% | 24.0% | 4.55% | 6.28% |
+| MARUTI | 1.53% | 24.3% | 4.15% | 4.93% |
+| BHARTIARTL | 1.36% | 21.6% | 3.81% | 4.40% |
+| KOTAKBANK | 1.51% | 23.9% | 3.73% | 5.37% |
+| RELIANCE | 1.57% | 24.9% | 3.69% | 4.94% |
+| HINDUNILVR | 1.44% | 22.9% | 3.60% | 5.62% |
+| HDFCBANK | 1.40% | 22.2% | 3.32% | 4.64% |
+| ASIANPAINT | 1.32% | 21.0% | 3.22% | 3.80% |
+| ICICIBANK | 1.34% | 21.3% | 3.11% | 3.72% |
+| SUNPHARMA | 1.21% | 19.2% | 2.96% | 3.67% |
+| SBIN | 1.31% | 20.8% | 2.95% | 4.13% |
+| LT | 1.05% | 16.6% | 2.94% | 3.53% |
+| ITC | 1.34% | 21.2% | 2.57% | 7.24% |
+| NIFTY50 | 0.91% | 14.4% | 2.41% | 2.76% |
 
 </details>
 <!-- SNAPSHOT:END -->
@@ -132,18 +132,18 @@ docker compose up --build   # API :8000, dashboard :8501, serving the committed 
 <!-- RESULTS:START -->
 ### Results on real Nifty 50 data
 
-> 16 series, 2019-01-22 to 2026-12-03 out of sample.
+> 16 series, 2019-01-22 to 2026-12-07 out of sample.
 
-**Variance forecast accuracy** - 31,063 out-of-sample forecasts per model on a common sample (2019-01-22 to 2026-12-03). QLIKE: lower is better. The gain is the QLIKE reduction relative to EWMA; DM p is a Newey-West Diebold-Mariano test pooled over tickers.
+**Variance forecast accuracy** - 31,095 out-of-sample forecasts per model on a common sample (2019-01-22 to 2026-12-07). QLIKE: lower is better. The gain is the QLIKE reduction relative to EWMA; DM p is a Newey-West Diebold-Mariano test pooled over tickers.
 
 | Model | QLIKE | Gain vs EWMA | DM p-value | MSE | Tickers won |
 |---|---|---|---|---|---|
-| LightGBM (pooled) | 1.7760 | +0.0753 | <0.001 | 114.90 | 16 of 16 |
-| GJR-GARCH(1,1,1)-t | 1.8277 | +0.0236 | 0.038 | 118.82 | 0 of 16 |
-| GARCH(1,1)-t | 1.8300 | +0.0213 | 0.094 | 120.33 | 0 of 16 |
-| EWMA (lambda=0.94) | 1.8513 | benchmark | - | 120.28 | 0 of 16 |
-| HAR (Garman-Klass) | 1.9110 | -0.0597 | 0.023 | 117.79 | 0 of 16 |
-| Historical (250d) | 1.9326 | -0.0813 | 0.074 | 127.80 | 0 of 16 |
+| LightGBM (pooled) | 1.7763 | +0.0750 | <0.001 | 115.02 | 16 of 16 |
+| GJR-GARCH(1,1,1)-t | 1.8277 | +0.0236 | 0.039 | 118.72 | 0 of 16 |
+| GARCH(1,1)-t | 1.8300 | +0.0212 | 0.094 | 120.23 | 0 of 16 |
+| EWMA (lambda=0.94) | 1.8512 | benchmark | - | 120.18 | 0 of 16 |
+| HAR (Garman-Klass) | 1.9108 | -0.0596 | 0.023 | 117.69 | 0 of 16 |
+| Historical (250d) | 1.9324 | -0.0812 | 0.074 | 127.69 | 0 of 16 |
 
 Lowest QLIKE: LightGBM (pooled). Significantly better than EWMA at the 5% level: LightGBM (pooled), GJR-GARCH(1,1,1)-t. Significantly worse: HAR (Garman-Klass).
 
@@ -151,9 +151,9 @@ Lowest QLIKE: LightGBM (pooled). Significantly better than EWMA at the 5% level:
 
 | Regime | Historical (250d) | EWMA (lambda=0.94) | GARCH(1,1)-t | GJR-GARCH(1,1,1)-t | HAR (Garman-Klass) | LightGBM (pooled) |
 |---|---|---|---|---|---|---|
-| Calm | 1.4337 | 1.4649 | 1.4198 | 1.4220 | 1.4739 | 1.3872 |
-| Normal | 1.7986 | 1.7908 | 1.7573 | 1.7597 | 1.7993 | 1.7229 |
-| Turbulent | 2.5801 | 2.3116 | 2.3269 | 2.3154 | 2.4729 | 2.2319 |
+| Calm | 1.4337 | 1.4649 | 1.4198 | 1.4220 | 1.4739 | 1.3886 |
+| Normal | 1.7983 | 1.7902 | 1.7567 | 1.7591 | 1.7985 | 1.7235 |
+| Turbulent | 2.5790 | 2.3115 | 2.3268 | 2.3152 | 2.4725 | 2.2300 |
 
 Lowest QLIKE per regime - calm: LightGBM (pooled); normal: LightGBM (pooled); turbulent: LightGBM (pooled).
 
@@ -161,12 +161,12 @@ Lowest QLIKE per regime - calm: LightGBM (pooled); normal: LightGBM (pooled); tu
 
 | model | qlike | mse | n |
 |---|---|---|---|
-| hist | 5.1571 | 2008.5554 | 1424 |
-| ewma | 3.7617 | 1878.5728 | 1424 |
-| garch | 3.9504 | 1887.7867 | 1424 |
-| gjr | 3.8545 | 1851.647 | 1424 |
-| har | 4.37 | 1828.2355 | 1424 |
-| lgbm | 3.5157 | 1778.7379 | 1424 |
+| hist | 5.1571 | 2008.5548 | 1424 |
+| ewma | 3.7617 | 1878.5722 | 1424 |
+| garch | 3.9504 | 1887.7863 | 1424 |
+| gjr | 3.8545 | 1851.6455 | 1424 |
+| har | 4.37 | 1828.2347 | 1424 |
+| lgbm | 3.5059 | 1782.7483 | 1424 |
 **Value-at-Risk backtests** - mean one-day violation rate across 16 tickers, the share of tickers passing the conditional-coverage test at the 5% level, and the mean ES ratio (realised / predicted Expected Shortfall on violation days; 1 is ideal). FHS = filtered historical simulation.
 
 99% level (expected violation rate 1.00%):
@@ -174,33 +174,33 @@ Lowest QLIKE per regime - calm: LightGBM (pooled); normal: LightGBM (pooled); tu
 | Model | FHS: violation rate | FHS: tickers passing | FHS: ES ratio | Normal: violation rate | Normal: tickers passing | Normal: ES ratio |
 |---|---|---|---|---|---|---|
 | Historical (250d) | 1.29% | 81% | 1.04 | 1.72% | 19% | 1.34 |
-| EWMA (lambda=0.94) | 1.26% | 100% | 1.00 | 1.80% | 12% | 1.25 |
+| EWMA (lambda=0.94) | 1.25% | 100% | 1.00 | 1.80% | 12% | 1.25 |
 | GARCH(1,1)-t | 1.24% | 100% | 1.00 | 1.54% | 38% | 1.24 |
-| GJR-GARCH(1,1,1)-t | 1.27% | 100% | 1.00 | 1.52% | 50% | 1.23 |
-| HAR (Garman-Klass) | 1.26% | 75% | 1.02 | 1.84% | 56% | 1.24 |
-| LightGBM (pooled) | 1.26% | 100% | 1.00 | 1.57% | 50% | 1.20 |
+| GJR-GARCH(1,1,1)-t | 1.27% | 100% | 1.00 | 1.52% | 56% | 1.23 |
+| HAR (Garman-Klass) | 1.26% | 81% | 1.02 | 1.83% | 50% | 1.24 |
+| LightGBM (pooled) | 1.23% | 100% | 1.00 | 1.55% | 50% | 1.20 |
 
 95% level (expected violation rate 5.00%):
 
 | Model | FHS: violation rate | FHS: tickers passing | FHS: ES ratio | Normal: violation rate | Normal: tickers passing | Normal: ES ratio |
 |---|---|---|---|---|---|---|
-| Historical (250d) | 5.43% | 56% | 1.01 | 4.15% | 31% | 1.26 |
-| EWMA (lambda=0.94) | 5.29% | 94% | 1.01 | 4.86% | 81% | 1.19 |
-| GARCH(1,1)-t | 5.16% | 81% | 1.01 | 3.96% | 38% | 1.20 |
-| GJR-GARCH(1,1,1)-t | 5.13% | 94% | 1.00 | 3.91% | 38% | 1.19 |
-| HAR (Garman-Klass) | 5.40% | 88% | 0.99 | 4.53% | 31% | 1.20 |
-| LightGBM (pooled) | 5.26% | 94% | 1.00 | 4.43% | 69% | 1.15 |
+| Historical (250d) | 5.42% | 56% | 1.01 | 4.14% | 31% | 1.26 |
+| EWMA (lambda=0.94) | 5.29% | 94% | 1.01 | 4.85% | 81% | 1.19 |
+| GARCH(1,1)-t | 5.16% | 81% | 1.01 | 3.95% | 31% | 1.20 |
+| GJR-GARCH(1,1,1)-t | 5.12% | 94% | 1.00 | 3.91% | 38% | 1.19 |
+| HAR (Garman-Klass) | 5.40% | 88% | 0.99 | 4.52% | 31% | 1.20 |
+| LightGBM (pooled) | 5.30% | 94% | 0.99 | 4.42% | 75% | 1.15 |
 
-**Portfolio VaR backtests** - a daily-rebalanced equal-weight book of 15 stocks, 1,692 common out-of-sample days (2020-01-31 to 2026-12-03). The 99% VaR should be breached on 1% of days; ES ratio = realised / predicted shortfall on breach days (1 is ideal); 97.5% is the Basel FRTB Expected Shortfall level.
+**Portfolio VaR backtests** - a daily-rebalanced equal-weight book of 15 stocks, 1,694 common out-of-sample days (2020-01-31 to 2026-12-07). The 99% VaR should be breached on 1% of days; ES ratio = realised / predicted shortfall on breach days (1 is ideal); 97.5% is the Basel FRTB Expected Shortfall level.
 
 | Model | 99% breaches | Kupiec p | Cond. coverage p | Basel zone (last 250d) | ES ratio 99% | ES ratio 97.5% | Passes |
 |---|---|---|---|---|---|---|---|
-| Historical simulation (500d) | 22 of 1692 (1.30%) | 0.235 | 0.370 | yellow | 1.05 | 1.02 | yes |
-| EWMA covariance, normal | 33 of 1692 (1.95%) | 0.001 | 0.001 | yellow | 1.25 | 1.28 | no |
-| EWMA covariance, FHS | 24 of 1692 (1.42%) | 0.104 | 0.188 | green | 1.03 | 1.08 | yes |
-| LightGBM vols + EWMA correlation, FHS | 22 of 1692 (1.30%) | 0.235 | 0.370 | green | 1.02 | 1.05 | yes |
+| Historical simulation (500d) | 22 of 1694 (1.30%) | 0.238 | 0.373 | yellow | 1.05 | 1.02 | yes |
+| EWMA covariance, normal | 33 of 1694 (1.95%) | 0.001 | 0.001 | yellow | 1.25 | 1.28 | no |
+| EWMA covariance, FHS | 24 of 1694 (1.42%) | 0.105 | 0.190 | green | 1.03 | 1.08 | yes |
+| LightGBM vols + EWMA correlation, FHS | 22 of 1694 (1.30%) | 0.238 | 0.373 | green | 1.03 | 1.06 | yes |
 
-**Risk attribution** (Euler allocation of tomorrow's 99% VaR). Each stock is 6.7% of the book, but the top three risk contributors are ICICIBANK 10.3%, HDFCBANK 8.8%, AXISBANK 7.6%. Diversification cuts the VaR by 37% against the sum of stand-alone position VaRs.
+**Risk attribution** (Euler allocation of tomorrow's 99% VaR). Each stock is 6.7% of the book, but the top three risk contributors are ICICIBANK 9.7%, HDFCBANK 8.5%, AXISBANK 7.9%. Diversification cuts the VaR by 38% against the sum of stand-alone position VaRs.
 
 **Stress tests on today's book** - historical crises replayed on the equal-weight portfolio, and instantaneous hypothetical shocks (the Nifty shock is mapped through each stock's 250-day beta).
 
@@ -213,7 +213,7 @@ Lowest QLIKE per regime - calm: LightGBM (pooled); normal: LightGBM (pooled); tu
 | Russia invades Ukraine | 2022-02-24 to 2022-02-24 | -4.59% | INR -4.59 lakh | -4.78% | 1 |
 | 2024 general election results day | 2024-06-04 to 2024-06-04 | -4.49% | INR -4.49 lakh | -5.93% | 1 |
 | Global sell-off (yen carry unwind) | 2024-08-05 to 2024-08-05 | -2.25% | INR -2.25 lakh | -2.68% | 1 |
-| Nifty 50 falls 10% (beta-mapped) | instantaneous | -9.45% | INR -9.45 lakh | - | - |
+| Nifty 50 falls 10% (beta-mapped) | instantaneous | -9.46% | INR -9.46 lakh | - | - |
 | Banks fall 15% | instantaneous | -5.00% | INR -5.00 lakh | - | - |
 | IT services fall 12% | instantaneous | -1.60% | INR -1.60 lakh | - | - |
 
